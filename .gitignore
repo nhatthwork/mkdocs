@@ -1,0 +1,30 @@
+# Python virtual env — mỗi máy tự tạo, không commit
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build output của zensical — CI/CD tự build lại trong Docker, không cần commit
+site/
+
+# Cache
+.cache/
+
+# Node (nếu có)
+node_modules/
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
