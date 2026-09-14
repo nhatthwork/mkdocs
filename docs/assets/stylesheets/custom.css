@@ -11,7 +11,8 @@
 
 .md-nav__link[href*="wiki.minvoice.com.vn"] .md-ellipsis,
 .md-nav__link[href*="tong-quan"] .md-ellipsis,
-.md-nav__link[href*="lich-su-chinh-sua"] .md-ellipsis {
+.md-nav__link[href*="lich-su-chinh-sua"] .md-ellipsis,
+.md-nav__link[href*="cam-nang-bhxh"] .md-ellipsis {
     color: #000000;
     font-weight: 700;
 }

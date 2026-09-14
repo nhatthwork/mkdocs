@@ -487,10 +487,12 @@ nav = [
             ]},
 
         { "New-invoice" = [
-         { "Đăng ký/ thay đổi tờ khai theo Nghị định 254/2026/NĐ-CP" = "tai-lieu/new-invoice/dang-ky-thay-doi-to-khai-theo-nd254.md" },
+         { "Đăng ký/ thay đổi tờ khai theo Nghị định 254/2026/NĐ-CP" = "tai-lieu/new-invoice/dang-ky-thay-doi-to-khai-theo-ND70.md" },
             "tai-lieu/new-invoice/thay-doi-dia-chi-tren-hoa-don.md",
             "tai-lieu/new-invoice/chuyen-doi-minvoice.md"
-        ]}
+        ]},
+
+        { "Cẩm nang BHXH – BHYT – BHTN" = "tai-lieu/cam-nang-bhxh.md" }
 ]}
 
 
