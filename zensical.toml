@@ -476,6 +476,7 @@ nav = [
                 "tai-lieu/etax-mobile/dang-nhap.md",
                 "tai-lieu/etax-mobile/to-khai-xac-thuc.md",
                 "tai-lieu/etax-mobile/huy-to-khai.md",
+                "tai-lieu/etax-mobile/xac-thuc-sinh-trac-hoc.md",
                 {"Tra cứu tờ khai" = [
                     "tai-lieu/etax-mobile/tra-cuu-to-khai/tra-cuu-to-khai-da-tra-ket-qua.md",
                     "tai-lieu/etax-mobile/tra-cuu-to-khai/tra-cuu-to-khai-chua-co-ket-qua.md",
