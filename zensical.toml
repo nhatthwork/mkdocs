@@ -27,6 +27,7 @@ site_author = "NHATTH"
 # Read more: https://zensical.org/docs/setup/basics/#copyright
 
 
+
 copyright = """
 Copyright &copy; 2026 M-invoice
 """
@@ -466,7 +467,8 @@ nav = [
         { "Tài liệu kỹ thuật 🖥️" = [
             "tai-lieu/huong-dan-dinh-danh-to-chuc.md",
             "tai-lieu/tai-lieu-ky-thuat/huong-dan-dang-ky-tai-khoan-giao-dich-thue-dien-tu-cho-ho-kinh-doanh.md",
-            "tai-lieu/tai-lieu-ky-thuat/e-com-ket-noi-tmdt.md"
+            "tai-lieu/tai-lieu-ky-thuat/e-com-ket-noi-tmdt.md",
+            "tai-lieu/tai-lieu-ky-thuat/tra-cuu-ma-dia-diem-kinh-doanh.md"
         ]},
 
         { "Tài liệu kinh doanh 💼" = [
@@ -817,3 +819,8 @@ mbhxh = "Bảo hiểm xã hội"
 icon = "fontawesome/solid/globe"
 link = "https://minvoice.vn"
 name = "Trang chủ M-invoice"
+
+
+[project.markdown.extensions]
+attr_list = {}
+md_in_html = {}
