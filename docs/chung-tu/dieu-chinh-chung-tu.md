@@ -12,11 +12,15 @@ icon: lucide/file-pen-line
 
     1. chứng từ cần điều chỉnh đã được gửi CQT thành công
 
-    2. chứng từ cần điều chỉnh ở Trạng thái Gốc (Mới) hoặc `bị điều chỉnh`
+    2. chứng từ cần điều chỉnh ở trạng thái "bị điều chỉnh"
+
+    3. chỉ chứng từ ký hiệu cũ CT/YYE lập theo Nghị định 70/2025/NĐ-CP, ở trạng thái Bị điều chỉnh (Tức là trước đây đã Bị điều chỉnh 1 lần rồi)
 
 ???+ Warning "Lưu ý"
 
     Nếu đã lựa chọn nghiệp vụ điều chỉnh thì không được thay thế chứng từ
+
+    chứng từ lập sai về mã số thuế hoặc số tiền phải lập chứng từ THAY THẾ, không điều chỉnh (Điều 20 TT91).
 
 **Thao tác điều chỉnh như sau**
 
@@ -25,6 +29,11 @@ icon: lucide/file-pen-line
     ### **Bước 1: Chọn chứng từ cần điều chỉnh --> Nghiệp vụ --> Điều chỉnh chứng từ**
 
     ![Hình 1](../assets/images/chung-tu/ct_dieuchinh_1.png "Hãy bấm vào để xem rõ hơn")
+
+    Khi lập **chúng từ điều chỉnh** phần mềm sẽ hiển thị **cảnh báo** theo **Điều 20 Thông tư 91/2026/TT-BTC** => Bấm có để lập chứng từ điều chỉnh
+
+    ![Hình 1](../assets/images/chung-tu/ct_dieuchinh_canhbao.png "Hãy bấm vào để xem rõ hơn"){width="600px"}
+
 
     ### **Bước 2: Ghi âm thu nhập chịu thuế cần giảm và giảm các thông tin bị giảm theo**
 

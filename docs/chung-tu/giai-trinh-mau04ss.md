@@ -33,6 +33,8 @@ icon: lucide/megaphone
 
 ![Hình 5](../assets/images/chung-tu/ct_giaitrinh_5.png "Hãy bấm vào để xem rõ hơn")
 
+Cột **Loại chứng từ** áp dụng tự nhận theo ký hiệu. Chứng từ ký hiệu CTYYXX nhận loại “Chứng từ điện tử khấu trừ thuế TNCN theo Nghị định 254/2026/NĐ-CP”
+
 ### **Bước 6 : Ký gửi CQT và gửi email**
 
 ![Hình 5](../assets/images/chung-tu/ct_giaitrinh_6.png "Hãy bấm vào để xem rõ hơn")

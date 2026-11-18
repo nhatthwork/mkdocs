@@ -33,11 +33,9 @@ icon: lucide/square-plus
 
     ![Hình 2](../assets/images/chung-tu/ct_lapchungtu_2.png "Hãy bấm vào để xem rõ hơn")
 
-    ![Hình 3](../assets/images/chung-tu/ct_lapchungtu_3.png "Hãy bấm vào để xem rõ hơn")
-
     ### **Bước 2: Nhập thông tin của chứng từ**
 
-    ![Hình 4](../assets/images/chung-tu/ct_lapchungtu_4.png "Hãy bấm vào để xem rõ hơn")
+    ![Hình 2](../assets/images/chung-tu/ct_lapchungtu_2.png "Hãy bấm vào để xem rõ hơn")
 
     ???+ note "Nội dung trên chứng từ (Khoản 18, Điều 1, nghị định 70)"
 
@@ -107,7 +105,6 @@ icon: lucide/square-plus
 
         - Điền các thông tin tính thuế,....
 
-    ![Hình 5](../assets/images/chung-tu/ct_lapchungtu_5.png "Hãy bấm vào để xem rõ hơn")
 
     ### **Bước 3: Kiểm tra thông tin trước khi ký gửi thuế**
 
@@ -123,7 +120,6 @@ icon: lucide/square-plus
 
     ![Hình 8](../assets/images/chung-tu/ct_lapchungtu_8.png "Hãy bấm vào để xem rõ hơn")
 
-    ![Hình 9](../assets/images/chung-tu/ct_lapchungtu_9.png "Hãy bấm vào để xem rõ hơn")
 
     <span style="color: red; font-weight: bold;">Chứng từ ngay sau khi ký sẽ tự động nhảy số chứng từ tiếp theo và ngày chứng từ sẽ ngày ký chứng từ</span>
 

@@ -27,11 +27,11 @@ icon: lucide/pencil-ruler
 
     **Chú thích:**
 
-    1. Điền lý do sai sót
+    1. Chọn loại chứng từ và điền lý do sai sót
 
     2. Điền **ngày lập chứng từ** của chứng từ muốn thay thế ở hệ thống cũ
 
-    3. Điền ký hiệu chứng từ ví dụ (CT/25E) và số chứng từ
+    3. Nhập tay ký hiệu chứng từ và số chứng từ
 
     4. Điền thông tin người nộp thuế đúng
 
@@ -49,21 +49,31 @@ icon: lucide/pencil-ruler
 
         Đây là việc phát hành một chứng từ điện tử mới để điều chỉnh cho chứng từ đã lập trên một hệ thống khác (ví dụ: chứng từ do nhà cung cấp A phát hành trên phần mềm A, sau đó doanh nghiệp chuyển sang phần mềm B và muốn phát hành chứng từ điều chỉnh trên hệ thống B).
 
-    Bước 1: Ở giao diện **"Chứng từ TNCN"** chọn chứng từ sai sót -> chọn phần **"Nghiệp vụ"** --> **Thay thế chứng từ trên hệ thống khác**
+        Chỉ làm điều chỉnh khi:
+        
+        1. chứng từ ký hiệu cũ CT/YYE lập theo Nghị định 70/2025/NĐ-CP, ở trạng thái Bị điều chỉnh (Tức là trước đây đã Bị điều chỉnh 1 lần rồi)
+        
+        2. chứng từ cần điều chỉnh ở trạng thái "bị điều chỉnh"
+
+    Bước 1: Ở giao diện **"Chứng từ TNCN"** chọn chứng từ sai sót -> chọn phần **"Nghiệp vụ"** --> **Điều chỉnh chứng từ trên hệ thống khác**
 
     ![Hình 1](../../assets/images/chung-tu/ct_dieu-chinh-tren-he-thong-khac_1.png)
 
-    Bước 2 : Lập chứng từ thay thế
+    Khi lập **chúng từ điều chỉnh** phần mềm sẽ hiển thị **cảnh báo** theo **Điều 20 Thông tư 91/2026/TT-BTC** => Bấm có để lập chứng từ điều chỉnh
 
-    ![Hình 3](../../assets/images/chung-tu/ct_dieu-chinh-tren-he-thong-khac_2.png)
+    ![Hình 1](../assets/images/chung-tu/ct_dieuchinh_canhbao.png "Hãy bấm vào để xem rõ hơn"){width="600px"}
+
+    Bước 2 : Chỉnh sửa lại thông tin điều chỉnh
+
+    ![Hình 3](../../assets/images/chung-tu/ct_thay-the-tren-he-thong-khac_2.png)
 
     **Chú thích:**
 
-    1. Điền lý do sai sót
+    1. Chọn loại chứng từ và điền lý do sai sót
 
     2. Điền **ngày lập chứng từ** của chứng từ muốn điều chỉnh ở hệ thống cũ
 
-    3. Điền ký hiệu chứng từ ví dụ (CT/25E) và số chứng từ
+    3. Điền ký hiệu chứng từ và số chứng từ
 
     4. Điền thông tin người nộp thuế đúng
 

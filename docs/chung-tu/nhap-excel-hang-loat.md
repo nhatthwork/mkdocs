@@ -21,9 +21,16 @@ icon: fontawesome/solid/file-excel
 
 ### **Bước 3: Nhập thông tin người nộp thuế tại excel**
 
-![Hình 3](../assets/images/chung-tu/ct_excel_3.png "Hãy bấm vào để xem rõ hơn")
 
-![Hình 4](../assets/images/chung-tu/ct_excel_4.png "Hãy bấm vào để xem rõ hơn")
+Tại sheet DuLieu, cột Khoản thu nhập *: Người dùng điền MÃ SỐ từ 1 đến 8, không điền tên khoản thu nhập.
+
+![Hình 3](../assets/images/chung-tu/ct_excel_10.png "Hãy bấm vào để xem rõ hơn")
+
+Tra mã tại sheet DM_KhoanThuNhap (cột “Giá trị trong XML gửi CQT”)
+
+![Hình 4](../assets/images/chung-tu/ct_excel_11.png "Hãy bấm vào để xem rõ hơn")
+
+![Hình 4](../assets/images/chung-tu/ct_excel_3.png "Hãy bấm vào để xem rõ hơn")
 
 !!! warning "Lưu ý"
 

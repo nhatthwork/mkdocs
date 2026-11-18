@@ -11,7 +11,8 @@ icon: lucide/replace
     Chỉ được phép sử dụng nghiệp vụ thay thế chứng từ với các điều kiện sau:
 
     1. chứng từ cần thay thế đã được gửi CQT thành công
-    2. chứng từ cần thay thế ở Trạng thái Gốc (Mới) hoặc Thay thế
+    2. chứng từ cần thay thế ở Trạng thái Gốc (Mới) hoặc Thay thế, thuộc mọi ký hiệu (lập theo NĐ70, NĐ 123, NĐ254)
+    3, Khi sai mã số thuế, sai số tiền hoặc các trường hợp không thuộc diện gửi 04/SS (Điều 20 TT91)
 
 ???+ Warning "Lưu ý"
 
@@ -23,17 +24,13 @@ icon: lucide/replace
 
 ![Hình 1](../assets/images/chung-tu/ct_thaythe_1.png "Hãy bấm vào để xem rõ hơn")
 
-### **Bước 2: Điền lý do sai sót và điền lại thông tin chứng từ cần thay thế**
+### **Bước 2: Điền lý do sai sót và điền lại thông tin chứng từ cần thay thế sau đó bấm Lưu**
 
 ![Hình 2](../assets/images/chung-tu/ct_thaythe_2.png "Hãy bấm vào để xem rõ hơn")
 
-**Bấm lưu**
-
-![Hình 3](../assets/images/chung-tu/ct_thaythe_3.png "Hãy bấm vào để xem rõ hơn")
-
 ### **Bước 3 : Kiểm tra thông tin -> ký gửi CQT**
 
-![Hình 4](../assets/images/chung-tu/ct_thaythe_4.png "Hãy bấm vào để xem rõ hơn")
+![Hình 4](../assets/images/chung-tu/ct_thaythe_3.png "Hãy bấm vào để xem rõ hơn")
 
 Như vậy quý khách đã thay thế thành công chứng từ
 

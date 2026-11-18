@@ -13,19 +13,17 @@ icon: lucide/calendar-sync
 
     Theo nghị định 70/2025/NĐ-CP và Thông tư 32/2025/TT-BTTC, Ký hiệu Chứng từ khấu trừ thuế TNCN được đánh theo năm và số chứng từ bắt đầu lại số 1 từ 01/01 hoặc ngày bắt đầu sử dụng chứng từ điện tử.
 
-???+ Note "Ví dụ"
-
-    Năm 2025 quý khách đang sử dụng ký hiệu CT/25E đến số 123 thì sang năm 2026 anh chị cần sử dụng ký hiệu CT/26E và số chứng từ sẽ bắt đầu lại từ 1
+    Trước khi sang năm mới 7 ngày, khi đăng nhập hệ thống hiển thị thông báo “Tạo ký hiệu theo năm tài chính” kèm danh sách ký hiệu đang dùng.
 
 ???+ Warning "Định nghĩa"
 
-    Ba ký tự đầu cố định là "CT/": viết tắt của chứng từ
+    Ký hiệu: nhập **6 ký tự** theo cấu trúc CTYYXX:
 
-    Hai ký tự tiếp theo: là năm lập chứng từ lấy theo 2 chữ số cuối của năm dương lịch, thay đổi theo năm
+    * CT – cố định, viết tắt của “chứng từ”.
 
-    Một ký tự cuối cố định là "E": thể hiện hình thức chứng từ là điện tử
+    * YY – 2 số cuối của năm lập chứng từ (năm 2026 là 26).
 
-    Ví dụ: CT/25E: Chứng từ khấu trừ thuế TNCN điện tử lập và cấp cho NNT trong năm 2025
+    * XX – 2 chữ cái viết hoa, đơn vị tự đặt theo nhu cầu quản lý.
 
 ### **Cách 1: Phần mềm hỗ trợ cập nhật**
 
@@ -33,7 +31,7 @@ icon: lucide/calendar-sync
 
 Khi đăng nhập vào phần mềm bạn sẽ thấy hiện lên 1 thông báo, bạn chỉ cần nhấn **Tạo ký hiệu mới** để phần mềm tự động cập nhật ký hiệu mới
 
-Truy cập vào **Chứng từ TNCN** ở phần ký hiệu sẽ thấy ký hiệu của năm 2026 -> khi bước sang 2026 anh chị chọn đúng ký hiệu này và xuất chứng từ
+Truy cập vào **Chứng từ TNCN** ở phần ký hiệu sẽ thấy ký hiệu của năm 2026 -> khi bước sang 2027 anh chị chọn đúng ký hiệu này và xuất chứng từ
 
 ![Hình 4](../../assets/images/chung-tu/ct_cap-nhat-ky-hieu_2.png "Hãy bấm vào để xem rõ hơn")
 
@@ -45,13 +43,13 @@ Bạn truy cập vào phần **Đăng ký phát hành --> Ký hiệu chứng t�
 
 Bấm **Thêm**
 
-![Hình 4](../../assets/images/chung-tu/ct_cap-nhat-ky-hieu_4.png "Hãy bấm vào để xem rõ hơn")
+![Hình 2](../assets/images/chung-tu/ct_kyhieu_3.png "Hãy bấm vào để xem rõ hơn")
 
-**Sửa đúng ký hiệu năm 2026 là CT/26E và bấm Lưu**
+**Sửa đúng ký hiệu năm 2027 và bấm Lưu**
 
-![Hình 4](../../assets/images/chung-tu/ct_cap-nhat-ky-hieu_5.png "Hãy bấm vào để xem rõ hơn")
+![Hình 2](../assets/images/chung-tu/ct_kyhieu_4.png "Hãy bấm vào để xem rõ hơn")
 
-Như vậy là bạn đã tạo thành công ký hiệu cho năm tài chính mới 2026
+Như vậy là bạn đã tạo thành công ký hiệu cho năm tài chính mới 2027
 
 ??? danger "Trường hợp lưu thành công nhưng không thấy hiện ký hiệu mới ở "Chứng từ TNCN""
 

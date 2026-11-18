@@ -10,37 +10,40 @@ icon: lucide/plus
 
     Dùng để tạo ký hiệu chứng từ khi mới phát hành chứng từ trên phần mềm
 
+    Từ ngày 16/11/2026, CQT cập nhật chứng từ khấu trừ thuế TNCN phải sử dụng ký hiệu mẫu mới theo Nghị định 254/2026/NĐ-CP và Điều 19, Phụ lục II Thông tư 91/2026/TT-BTC.
+
+Khi đăng nhập, nếu đơn vị chưa có ký hiệu theo mẫu mới, hệ thống hiển thị thông báo: **Cấu hình bộ ký hiệu mới theo Nghị định 254**
+
+- Nhấn [Đăng ký ký hiệu mới] để chuyển sang màn tạo ký hiệu (mục 2).
+
+- Thông báo tiếp tục hiển thị ở các lần đăng nhập sau cho đến khi đơn vị tạo xong ký hiệu mới.
+
+![Hình 1](../assets/images/chung-tu/ct_kyhieu_0.png "Hãy bấm vào để xem rõ hơn")
+
 <p align="center" style="font-weight: bold;">Hướng dẫn tạo chi tiết</p>
 
 ### **Bước 1: Đăng ký phát hành --> chứng từ**
 
 ![Hình 1](../assets/images/chung-tu/ct_kyhieu_1.png "Hãy bấm vào để xem rõ hơn")
 
-<span style="color: red; font-size: 20px;font-weight: bold;">Trường hơp đã tạo sẵn như ảnh dưới đây anh chị không cần thao tác tạo nữa</span>
-
-![Hình 2](../assets/images/chung-tu/ct_kyhieu_2.png "Hãy bấm vào để xem rõ hơn")
-
 Bấm **thêm** để tạo ký hiệu chứng từ
 
 ![Hình 2](../assets/images/chung-tu/ct_kyhieu_3.png "Hãy bấm vào để xem rõ hơn")
 
-**Ký hiệu chứng từ sẽ mặc định là CT/25E**
-
 ???+ Note "Gợi ý"
 
-    + Ba ký tự đầu cố định là "CT/": viết tắt của chứng từ
+    + Ba ký tự đầu cố định là CT – cố định, viết tắt của “chứng từ”.
 
-    + Hai ký tự tiếp theo: là năm lập chứng từ lấy theo 2 chữ số cuối của năm dương lịch, thay đổi theo năm
+    + Hai ký tự tiếp theo: YY – 2 số cuối của năm lập chứng từ (năm 2026 là 26).
 
-    + Một ký tự cuối cố định là "E": thể hiện hình thức chứng từ là điện tử
+    + Hai ký tự cuối: XX – 2 chữ cái viết hoa, đơn vị tự đặt theo nhu cầu quản lý.
 
-    Ví dụ: CT/25E: Chứng từ khấu trừ thuế TNCN điện tử lập và cấp cho NNT trong năm 2025
+    Ví dụ: CT26KT – chứng từ lập năm 2026, do bộ phận Kế toán quy ước ký hiệu KT. Các ký hiệu sai cấu trúc như CT26A1, CT2026AA sẽ không được chấp nhận.
 
 ### **Bước 2: Bấm lưu đê tạo chứng từ**
 
 ![Hình 4](../assets/images/chung-tu/ct_kyhieu_4.png "Hãy bấm vào để xem rõ hơn")
 
-![Hình 5](../assets/images/chung-tu/ct_kyhieu_5.png "Hãy bấm vào để xem rõ hơn")
 
 Như vậy bạn đã hoàn thành việc tạo mới ký hiệu chứng từ
 
