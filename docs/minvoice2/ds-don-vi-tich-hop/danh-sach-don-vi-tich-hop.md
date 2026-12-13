@@ -377,7 +377,8 @@ let headers = [];
 
 async function loadSheetData() {
   try {
-    const response = await fetch(API_URL, { headers: { Accept: 'application/json' } });
+    // no-cache: luôn hỏi lại server (nginx cache 10s), không dùng bản cũ trong trình duyệt
+    const response = await fetch(API_URL, { cache: 'no-cache', headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
     if (!data.ok || !Array.isArray(data.items)) throw new Error('Dữ liệu không hợp lệ');
