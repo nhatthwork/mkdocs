@@ -355,30 +355,55 @@ a.guide-link:hover { background: #dfe2ff; border-color: var(--accent); }
   </div>
 
   <div class="tbl-footer">
-    <div class="tbl-last-updated">Last updated on <strong>Mar 11, 2026</strong> by <strong>nhatth</strong></div>
+    <div class="tbl-last-updated" id="tbl-last-updated"></div>
   </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 <script>
-const hiddenCols = [2, 7, 8, 9, 10, 11];
+// Dữ liệu lấy từ msupport (Đối tác tích hợp) qua proxy nginx của chính site docs:
+// khóa X-Api-Key gắn phía server (nginx/40-msupport-proxy.sh), không nằm trong trang này.
+const API_URL = '/api/integration-solutions';
+const COLUMNS = [
+  ['Tên nhà cung cấp',     it => it.vendor],
+  ['Tên sản phẩm',         it => it.product],
+  ['Dự án tích hợp',       it => it.project],
+  ['Trạng thái',           it => it.statusName],
+  ['Phiên bản tích hợp',   it => it.products],
+  ['Phương thức tích hợp', it => it.method],
+];
+const hiddenCols = [];
 let rawRows = [];
 let headers = [];
 
 async function loadSheetData() {
-  const url = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQmQYH5j8ruAENtaIj8LXF_2wlYDnznZhRi0urxGWo8HBqRK4huxRICTQRl54e_wdKuGV-KfTE1-IQY/pub?gid=1990243708&single=true&output=csv';
   try {
-    const response = await fetch(url);
-    const text = await response.text();
-    const results = Papa.parse(text, { header: false, skipEmptyLines: true });
-    rawRows = results.data;
-    headers = rawRows[0].filter((_, idx) => !hiddenCols.includes(idx));
+    const response = await fetch(API_URL, { headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const data = await response.json();
+    if (!data.ok || !Array.isArray(data.items)) throw new Error('Dữ liệu không hợp lệ');
+    headers = COLUMNS.map(c => c[0]);
+    rawRows = [headers, ...data.items.map(it => COLUMNS.map(c => (c[1](it) ?? '').toString().trim()))];
+    showLastUpdated(data.items);
     renderTable(rawRows);
   } catch (err) {
+    console.error('Tải danh sách đơn vị tích hợp lỗi:', err);
     document.querySelector('.tbl-scroll').innerHTML =
       `<div class="tbl-loading" style="color:#c0392b;">⚠️ Không thể tải dữ liệu. Vui lòng thử lại.</div>`;
     document.getElementById('tbl-count').textContent = 'Lỗi';
   }
+}
+
+// "Last updated on ..." = lần cập nhật gần nhất của dữ liệu
+function showLastUpdated(items) {
+  const el = document.getElementById('tbl-last-updated');
+  const times = items.map(it => Date.parse(it.updatedAt)).filter(t => !isNaN(t));
+  if (!el || times.length === 0) return;
+  const d = new Date(Math.max(...times));
+  el.innerHTML = `Last updated on <strong>${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</strong>`;
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
 function getInitials(name) {
@@ -457,10 +482,10 @@ function renderTable(data) {
 
 function highlightMatch(text, keywords = []) {
   if (!text) return text;
-  let result = String(text);
+  let result = escapeHtml(String(text));   // dữ liệu từ API: thoát HTML trước khi chèn
   keywords.forEach(kw => {
     if (!kw) return;
-    const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const esc = escapeHtml(kw).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     result = result.replace(new RegExp(`(${esc})`, 'gi'), `<span class="tbl-hl">$1</span>`);
   });
   return result;
@@ -503,7 +528,7 @@ function applyFilter() {
           const v = cellText.trim().toLowerCase();
           if (v.includes('golive'))           span.classList.add('status-golive');
           else if (v.includes('ngưng'))       span.classList.add('status-stopped');
-          else if (v.includes('thực hiện'))   span.classList.add('status-inprogress');
+          else if (v.includes('thực hiện') || v.includes('đang tích hợp')) span.classList.add('status-inprogress');
           else if (v.includes('kiểm thử'))    span.classList.add('status-checking');
           td.appendChild(span);
         }

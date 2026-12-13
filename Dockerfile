@@ -26,6 +26,9 @@ RUN find /docs/site -name "*.html" \
 
 # -------- RUNTIME STAGE --------
 FROM nginx:alpine
+# Proxy /api/integration-solutions → msupport (khóa lấy từ biến môi trường MSUPPORT_API_KEY lúc chạy)
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
+COPY --chmod=755 nginx/40-msupport-proxy.sh /docker-entrypoint.d/40-msupport-proxy.sh
 COPY --from=build /docs/site /usr/share/nginx/html
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
