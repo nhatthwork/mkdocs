@@ -538,6 +538,7 @@ extra_javascript = [
   "assets/javascripts/cards.js",
   "assets/javascripts/home.js",
   "assets/javascripts/nav-parent.js",
+  "assets/javascripts/repo-link-title.js",
 ]
 # ----------------------------------------------------------------------------
 # Section for configuring theme options

@@ -141,6 +141,28 @@ html[data-theme='dark'] {
   letter-spacing: 0.01em;
 }
 
+/* Reload button */
+.tbl-reload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 5px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s;
+}
+.tbl-reload-btn:hover:not(:disabled) { border-color: var(--accent); }
+.tbl-reload-btn:disabled { cursor: default; opacity: 0.7; }
+.tbl-reload-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+.tbl-reload-btn.is-loading svg { animation: tbl-spin 0.7s linear infinite; }
+
 /* ── TABLE WRAPPER ── */
 .tbl-scroll {
   width: 100%;
@@ -345,6 +367,10 @@ a.guide-link:hover { background: #dfe2ff; border-color: var(--accent); }
       <input type="text" id="global-search" class="tbl-search-input" placeholder="Tìm kiếm toàn bộ...">
     </div>
     <span class="tbl-count-badge" id="tbl-count">Đang tải...</span>
+    <button type="button" class="tbl-reload-btn" id="tbl-reload" title="Tải lại dữ liệu mới nhất">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      Tải lại
+    </button>
   </div>
 
   <div class="tbl-scroll">
@@ -376,22 +402,50 @@ let rawRows = [];
 let headers = [];
 
 async function loadSheetData() {
+  const btn = document.getElementById('tbl-reload');
+  if (btn) { btn.disabled = true; btn.classList.add('is-loading'); }
   try {
     // no-cache: luôn hỏi lại server (nginx cache 10s), không dùng bản cũ trong trình duyệt
     const response = await fetch(API_URL, { cache: 'no-cache', headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
     if (!data.ok || !Array.isArray(data.items)) throw new Error('Dữ liệu không hợp lệ');
+    const filters = getColumnFilterValues();   // giữ bộ lọc đang chọn khi bấm Tải lại
     headers = COLUMNS.map(c => c[0]);
     rawRows = [headers, ...data.items.map(it => COLUMNS.map(c => (c[1](it) ?? '').toString().trim()))];
     showLastUpdated(data.items);
     renderTable(rawRows);
+    restoreColumnFilterValues(filters);
   } catch (err) {
     console.error('Tải danh sách đơn vị tích hợp lỗi:', err);
-    document.querySelector('.tbl-scroll').innerHTML =
-      `<div class="tbl-loading" style="color:#c0392b;">⚠️ Không thể tải dữ liệu. Vui lòng thử lại.</div>`;
-    document.getElementById('tbl-count').textContent = 'Lỗi';
+    if (document.querySelector('.tbl-main')) {
+      // Đã có bảng (bấm Tải lại bị lỗi): giữ dữ liệu đang xem, chỉ báo lỗi
+      document.getElementById('tbl-count').textContent = '⚠️ Tải lại lỗi, thử lại sau';
+    } else {
+      document.querySelector('.tbl-scroll').innerHTML =
+        `<div class="tbl-loading" style="color:#c0392b;">⚠️ Không thể tải dữ liệu. Vui lòng thử lại.</div>`;
+      document.getElementById('tbl-count').textContent = 'Lỗi';
+    }
+  } finally {
+    if (btn) { btn.disabled = false; btn.classList.remove('is-loading'); }
   }
+}
+
+function getColumnFilterValues() {
+  return Array.from(document.querySelectorAll('.tbl-filter-row td'))
+    .map(td => { const el = td.querySelector('input,select'); return el ? el.value : ''; });
+}
+
+function restoreColumnFilterValues(values) {
+  if (!values.length) return;
+  document.querySelectorAll('.tbl-filter-row td').forEach((td, i) => {
+    const el = td.querySelector('input,select');
+    if (!el || !values[i]) return;
+    // select: chỉ chọn lại nếu giá trị vẫn còn trong dữ liệu mới
+    if (el.tagName === 'SELECT' && !Array.from(el.options).some(o => o.value === values[i])) return;
+    el.value = values[i];
+  });
+  applyFilter();
 }
 
 // "Last updated on ..." = lần cập nhật gần nhất của dữ liệu
@@ -588,6 +642,7 @@ function applyFilter() {
   if (badge) badge.textContent = count > 0 ? `${count} kết quả` : 'Không có kết quả';
 }
 
+document.getElementById('tbl-reload').onclick = () => loadSheetData();
 loadSheetData();
 
 // Tự đo chiều cao navbar MkDocs và set offset cho sticky header
